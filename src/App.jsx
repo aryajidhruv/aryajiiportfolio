@@ -178,7 +178,7 @@ function About() {
             </div>
             <div className="p-5 rounded-2xl border border-white/10 bg-white/[0.02]">
               <div className="text-[10px] uppercase tracking-[0.3em] text-orange-500 font-bold mb-2">Focus</div>
-              <div className="text-white font-bold">Full-Stack Web</div>
+              <div className="text-white font-bold">Full-Stack Software Developer</div>
               <div className="text-sm text-gray-500">React · Node.js · MongoDB</div>
             </div>
           </div>
