@@ -20,10 +20,10 @@ export const projects = [
     description:
       "An AI-powered outbound calling platform for Indian businesses. An AI voice agent calls contacts, holds real conversations, and delivers instant results with transcripts and sentiment analysis.",
     highlights: [
-      "Zustand global state for complex multi-step call workflows",
+      "Redux Toolkit global state for complex multi-step call workflows",
       "Optimistic UI updates & request deduplication for a lag-free dashboard",
     ],
-    tags: ["React", "Node.js", "MongoDB", "Zustand", "Vapi AI"],
+    tags: ["React", "Node.js", "MongoDB", "Redux Toolkit", "Vapi AI"],
     link: "https://aibuisness-murex.vercel.app/",
     image: CallIQImg,
     accent: "from-cyan-500/30 to-blue-600/10",
@@ -123,7 +123,7 @@ export const experience = [
         feature delivery by <b>40%</b>.
       </>,
       <>
-        Managed application state with <b>Zustand</b>, avoiding redundant
+        Managed application state with <b>Redux Toolkit</b>, avoiding redundant
         network calls and unnecessary re-renders for a smoother, more
         responsive UI.
       </>,
@@ -138,7 +138,7 @@ export const experience = [
         to extend.
       </>,
     ],
-    tags: ["React.js", "Node.js", "Express", "MongoDB", "Zustand", "System Design"],
+    tags: ["React.js", "Node.js", "Express", "MongoDB", "Redux Toolkit", "System Design"],
   },
 ];
 
