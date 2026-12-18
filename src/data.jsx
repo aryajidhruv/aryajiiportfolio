@@ -1,6 +1,8 @@
 import PasteAppImg from "./assets/PasteAppImg.png";
 import XuzuImg from "./assets/XuzuImg.png";
 import CallIQImg from "./assets/CallIQImg.png";
+import ARFitnessImg from "./assets/ARFitnessImg.png";
+import NotifyImg from "./assets/NotifyImg.png";
 
 export const profile = {
   name: "Dhruv Arya",
@@ -28,30 +30,30 @@ export const projects = [
   },
   {
     title: "AR Fitness",
-    category: "Fitness Web App",
+    category: "Gym & Personal Training Website",
     description:
-      "A modern fitness platform that helps users discover workouts, follow structured training plans, and stay consistent with their fitness goals, wrapped in a bold, fully responsive interface.",
+      "A high-impact website for a strength and fat-loss gym in Delhi. It showcases coaches, training programs and member transformations, and turns visitors into free-trial bookings.",
     highlights: [
-      "Component-driven UI with reusable, responsive layouts",
-      "Fast, mobile-first experience deployed on Vercel",
+      "Interactive before/after physique toggle to show member progress",
+      "Program, membership and gallery sections with a one-tap WhatsApp contact",
     ],
-    tags: ["React", "Tailwind CSS", "Responsive Design", "Vercel"],
+    tags: ["React", "Tailwind CSS", "Animations", "Responsive Design"],
     link: "https://ar-fitness-one.vercel.app/",
-    image: null,
+    image: ARFitnessImg,
     accent: "from-orange-500/30 to-red-600/10",
   },
   {
     title: "Notify",
-    category: "Productivity App",
+    category: "Web Monitoring SaaS",
     description:
-      "A clean productivity app for capturing, organizing, and revisiting notes and reminders, designed to keep important things one click away with a distraction-free UI.",
+      "Stop refreshing pages. Paste a link, describe what you're waiting for in one plain sentence, and Notify watches the page and emails you only when a matching update appears.",
     highlights: [
-      "Instant create / edit / delete flows with persistent state",
-      "Minimal, keyboard-friendly interface focused on speed",
+      "Natural-language interests instead of keywords or filters",
+      "Tracks government, careers, event and announcement pages, with email alerts",
     ],
-    tags: ["React", "Tailwind CSS", "State Management", "Vercel"],
+    tags: ["React", "Node.js", "Email Alerts", "Tailwind CSS"],
     link: "https://notify-chi-five.vercel.app/",
-    image: null,
+    image: NotifyImg,
     accent: "from-violet-500/30 to-fuchsia-600/10",
   },
   {
