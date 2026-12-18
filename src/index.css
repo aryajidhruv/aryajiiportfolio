@@ -25,3 +25,18 @@ html {
   .reveal { opacity: 1; transform: none; transition: none; }
   .animate-spin-slow { animation: none; }
 }
+
+/* Cartoon coding scene */
+@keyframes dev-bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes dev-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+@keyframes dev-blink { 0%,94%,100% { transform: scaleY(1); } 97% { transform: scaleY(0.1); } }
+@keyframes dev-glow { 0%,100% { opacity: 0.12; } 50% { opacity: 0.3; } }
+@keyframes dev-steam { 0%,100% { transform: translateY(0); opacity: 0.6; } 50% { transform: translateY(-6px); opacity: 0.15; } }
+.dev-bob { animation: dev-bob 0.7s ease-in-out infinite; }
+.dev-float { animation: dev-float 3.2s ease-in-out infinite; }
+.dev-blink { animation: dev-blink 4s infinite; transform-box: fill-box; transform-origin: center; }
+.dev-glow { animation: dev-glow 1.6s ease-in-out infinite; }
+.dev-steam { animation: dev-steam 2s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .dev-bob, .dev-float, .dev-blink, .dev-glow, .dev-steam { animation: none; }
+}
