@@ -117,28 +117,28 @@ export const experience = [
     period: "August 2026 – November 2026",
     points: [
       <>
-        Engineered modular full-stack applications using <b>React.js</b>,{" "}
-        <b>Tailwind CSS</b> and <b>Node.js</b>, decoupling frontend components
-        from backend REST APIs to accelerate feature deployment cycles by{" "}
-        <b>40%</b>.
+        Built modular full-stack features with the <b>MERN stack</b> (
+        <b>MongoDB, Express, React.js, Node.js</b>) and <b>Tailwind CSS</b>,
+        decoupling frontend components from backend REST APIs to speed up
+        feature delivery by <b>40%</b>.
       </>,
       <>
-        Optimized server interactions by integrating <b>Zustand</b> with
-        database caching layers, eliminating redundant network calls and
-        deep-tree re-renders.
+        Managed application state with <b>Zustand</b>, avoiding redundant
+        network calls and unnecessary re-renders for a smoother, more
+        responsive UI.
       </>,
       <>
-        Architected resilient <b>API integration & database management</b>{" "}
-        using strict schema validation, ORM models and request deduplication,
-        reducing client-server runtime crashes to near-zero.
+        Integrated <b>REST APIs</b> with <b>MongoDB</b> using schema
+        validation and request deduplication, reducing client-server runtime
+        errors.
       </>,
       <>
-        Implemented <b>performance optimization & DevOps</b> workflows with
-        Redis caching, server-side code-splitting and CI/CD pipelines to cut
-        bundle sizes and server latency.
+        Applied <b>basic system design</b> principles, keeping the frontend,
+        API and database layers separate so the codebase stays clean and easy
+        to extend.
       </>,
     ],
-    tags: ["React.js", "Node.js", "Zustand", "Redis", "CI/CD"],
+    tags: ["React.js", "Node.js", "Express", "MongoDB", "Zustand", "System Design"],
   },
 ];
 
