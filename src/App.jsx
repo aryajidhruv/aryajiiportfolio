@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { profile, projects, skills, experience, education } from "./data.jsx";
-import CodingScene from "./CodingScene.jsx";
 
 const navLinks = [
   { href: "#about", label: "About" },
@@ -142,19 +141,6 @@ function Hero() {
         </div>
       </div>
     </main>
-  );
-}
-
-function Squad() {
-  return (
-    <section className="reveal max-w-5xl mx-auto px-6 py-10">
-      <div className="relative rounded-[2rem] border border-white/10 bg-gradient-to-b from-white/[0.04] to-transparent p-4 md:p-8 overflow-hidden">
-        <CodingScene />
-        <p className="text-center font-mono text-[11px] uppercase tracking-[0.4em] text-gray-500 mt-2">
-          Code. Coffee. Repeat.
-        </p>
-      </div>
-    </section>
   );
 }
 
@@ -410,7 +396,6 @@ export default function App() {
       <div className="relative z-10">
         <Header />
         <Hero />
-        <Squad />
         <About />
         <Experience />
         <Skills />
