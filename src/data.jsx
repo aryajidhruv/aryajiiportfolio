@@ -80,7 +80,7 @@ export const projects = [
       "One-click copy & share for every snippet",
     ],
     tags: ["React", "Redux", "Tailwind CSS", "Local Storage"],
-    link: "https://paste-app-iota-nine.vercel.app/",
+    link: "https://pasteapp-tawny.vercel.app/",
     image: PasteAppImg,
     accent: "from-amber-500/30 to-yellow-600/10",
   },
