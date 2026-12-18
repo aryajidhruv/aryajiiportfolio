@@ -1,6 +1,6 @@
 # Dhruv Arya | Portfolio
 
-A responsive, single-page developer portfolio showcasing my projects, skills, and experience as a **Full-Stack Developer**. Built with React and Tailwind CSS.
+A responsive, single-page developer portfolio showcasing my projects, skills, and experience as a **Full-Stack Software Developer**. Built with React and Tailwind CSS.
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white)
@@ -134,7 +134,7 @@ The site is a static Vite build and deploys easily to [Vercel](https://vercel.co
 
 ## Contact
 
-**Dhruv Arya**, Full-Stack Developer
+**Dhruv Arya**, Full-Stack Software Developer
 
 - GitHub: [@aryajidhruv](https://github.com/aryajidhruv)
 - LinkedIn: [dhruv-arya](https://linkedin.com/in/dhruv-arya-39a3762b1)

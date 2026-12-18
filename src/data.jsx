@@ -6,7 +6,7 @@ import NotifyImg from "./assets/NotifyImg.png";
 
 export const profile = {
   name: "Dhruv Arya",
-  role: "Full-Stack Developer",
+  role: "Full-Stack Software Developer",
   email: "aryajiidhruv@gmail.com",
   github: "https://github.com/aryajidhruv",
   linkedin: "https://linkedin.com/in/dhruv-arya-39a3762b1",

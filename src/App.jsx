@@ -156,7 +156,7 @@ function About() {
 
         <div className="space-y-6 text-gray-400 text-lg leading-relaxed">
           <p>
-            I'm a result-driven <span className="text-white font-bold">full-stack developer</span> who loves
+            I'm a result-driven <span className="text-white font-bold">full-stack software developer</span> who loves
             decoupling clean, responsive UI layers built with <span className="text-white font-bold">React.js</span>{" "}
             and <span className="text-white font-bold">Tailwind CSS</span> from robust{" "}
             <span className="text-white font-bold">Node.js APIs</span> and well-designed database schemas.
