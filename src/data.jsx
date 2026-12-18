@@ -114,7 +114,7 @@ export const experience = [
   {
     company: "Be Medic Academy",
     role: "Frontend Developer Intern",
-    period: "April 2026 – June 2026",
+    period: "August 2026 – November 2026",
     points: [
       <>
         Engineered modular full-stack applications using <b>React.js</b>,{" "}
