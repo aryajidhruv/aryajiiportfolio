@@ -38,7 +38,7 @@ export const projects = [
       "Program, membership and gallery sections with a one-tap WhatsApp contact",
     ],
     tags: ["React", "Tailwind CSS", "Animations", "Responsive Design"],
-    link: "https://ar-fitness-one.vercel.app/",
+    link: "https://arfitness.online/",
     image: ARFitnessImg,
     accent: "from-orange-500/30 to-red-600/10",
   },

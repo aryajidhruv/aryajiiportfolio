@@ -43,7 +43,7 @@ This portfolio presents who I am and what I have built: live projects, the techn
 | # | Project | Description | Live |
 |---|---------|-------------|------|
 | 1 | **CallIQ** | AI-powered outbound calling platform with transcripts and sentiment analysis | [Visit](https://aibuisness-murex.vercel.app/) |
-| 2 | **AR Fitness** | Gym and personal-training website with coaches, programs and member transformations | [Visit](https://ar-fitness-one.vercel.app/) |
+| 2 | **AR Fitness** | Gym and personal-training website with coaches, programs and member transformations | [Visit](https://arfitness.online/) |
 | 3 | **Notify** | Describe what you are waiting for in one sentence and get an email when a watched page matches | [Visit](https://notify-chi-five.vercel.app/) |
 | 4 | **Xuzu** | College website for campus information, resources and updates | [Visit](https://www.xuzu.in/) |
 | 5 | **PasteApp** | Code snippet manager with a distraction-free UI | [Visit](https://pasteapp-tawny.vercel.app/) |
